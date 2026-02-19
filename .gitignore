@@ -1,0 +1,25 @@
+# Build output
+build/
+bin/
+out/
+*.class
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+
+# Gradle
+.gradle/
+
+# IDE
+*.iml
+.idea/
+.vscode/
+.settings/
+.project
+.classpath
+
+# Claude Code
+.claude/
+
+# OS
+Thumbs.db
+.DS_Store
